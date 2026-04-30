@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-<title>Transportes Poblete – Mudanzas y carga en Chile</title>
+<title>Transportes Poblete – Transporte de carga y logística en Chile</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,600;0,700;0,900;1,700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -92,7 +92,7 @@
     50% { box-shadow: 0 6px 40px rgba(37,211,102,0.85), 0 0 0 10px rgba(37,211,102,0.12); }
   }
 
-  /* ── HERO (Diagonal eliminada) ── */
+  /* ── HERO ── */
   #hero {
     position: relative; min-height: 100vh;
     display: flex; align-items: center; justify-content: flex-start;
@@ -215,8 +215,79 @@
   #mvp .section-tag { color: rgba(255,255,255,0.5); }
   #mvp .section-title { color: var(--white); }
 
-  /* ── SERVICIOS 3x2 ── */
-  #servicios { padding: 100px 0; background: var(--gray-light); }
+  /* ── SERVICIOS PRINCIPALES (NUEVO) ── */
+  #servicios-principales {
+    padding: 100px 0;
+    background: var(--gray-light);
+  }
+  .servicios-grid-nuevo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3rem;
+  }
+  .servicio-card-nuevo {
+    background: var(--white);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    position: relative;
+  }
+  .servicio-card-nuevo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0,0,0,0.12);
+  }
+  .servicio-img-nuevo {
+    height: 200px;
+    overflow: hidden;
+  }
+  .servicio-img-nuevo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+  }
+  .servicio-card-nuevo:hover .servicio-img-nuevo img {
+    transform: scale(1.05);
+  }
+  .servicio-contenido {
+    padding: 1.8rem;
+  }
+  .servicio-contenido h3 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 1rem;
+  }
+  .servicio-contenido p {
+    color: #5A6480;
+    line-height: 1.6;
+    margin-bottom: 1.2rem;
+    font-size: 0.95rem;
+  }
+  .servicio-lista {
+    list-style: none;
+    margin-top: 1rem;
+  }
+  .servicio-lista li {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.85rem;
+    margin-bottom: 0.6rem;
+    color: var(--blue);
+  }
+  .servicio-lista li i {
+    color: var(--orange);
+    width: 18px;
+    font-size: 0.9rem;
+  }
+
+  /* ── SERVICIOS ORIGINALES (AJUSTADOS) ── */
+  #servicios { padding: 100px 0; background: var(--white); }
   .servicios-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -251,9 +322,9 @@
   .equipo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; }
   .equipo-item { display: flex; align-items: center; gap: .7rem; padding: .85rem 1rem; border-radius: 6px; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.1); font-size: 0.9rem; font-weight: 500; color: rgba(255,255,255,0.9); transition: background .2s; }
   .equipo-item:hover { background: rgba(244,123,32,0.18); }
-  .equipo-item i { color: var(--orange); width: 18px; text-align: center; }
+  .equipo-item i { color: var(--orange); width: 22px; text-align: center; font-size: 1rem; }
 
-  /* ── GALERÍA (4x4 desktop, 2x2 mobile, sin hover text) ── */
+  /* ── GALERÍA ── */
   #galeria { padding: 100px 0; background: var(--gray-light); }
   .galeria-grid {
     display: grid;
@@ -277,7 +348,7 @@
   }
   .galeria-item:hover img { transform: scale(1.06); }
 
-  /* ── NUESTRA FLOTA (VIDEO MUTEADO) ── */
+  /* ── FLOTA (VIDEO) ── */
   #flota {
     padding: 100px 0;
     background: var(--white);
@@ -323,17 +394,62 @@
     line-height: 1.6;
   }
 
-  /* ── COBERTURA SUR DE CHILE ── */
-  #cobertura { padding: 100px 0; background: var(--white); }
-  .cities-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(170px,1fr)); gap: 1rem; margin-top: 3rem; }
-  .city-card { background: var(--white); border-radius: 10px; overflow: hidden; border: 1px solid #E5E9F0; transition: transform .25s, box-shadow .25s; cursor: default; }
-  .city-card:hover { transform: translateY(-5px); box-shadow: 0 14px 32px rgba(11,43,107,0.12); }
-  .city-num { width: 100%; padding: 1.2rem; display: flex; align-items: center; justify-content: center; background: var(--blue); position: relative; }
-  .city-num span { font-family: 'Barlow Condensed', sans-serif; font-size: 2.2rem; font-weight: 900; color: rgba(255,255,255,0.2); }
-  .city-num i { position: absolute; color: var(--orange); font-size: 1.5rem; }
-  .city-info { padding: 1rem 1.2rem; text-align: center; }
-  .city-info p { font-size: 0.72rem; letter-spacing: .12em; text-transform: uppercase; color: var(--orange); margin-bottom: .2rem; }
-  .city-info h4 { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.2rem; text-transform: uppercase; color: var(--blue); }
+  /* ── EXPANSIÓN NACIONAL (MAPA CON ZOOM) ── */
+  #expansion {
+    padding: 100px 0;
+    background: var(--white);
+  }
+  .expansion-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 3rem;
+  }
+  .expansion-text p {
+    font-size: 1.08rem;
+    line-height: 1.75;
+    color: #3A4460;
+    margin-bottom: 1.2rem;
+  }
+  .expansion-text strong {
+    color: var(--orange);
+  }
+  .map-container {
+    background: var(--gray-light);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+  }
+  .map-container:hover {
+    transform: scale(1.02);
+  }
+  .map-image {
+    width: 100%;
+    overflow: hidden;
+  }
+  .map-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease;
+  }
+  .map-container:hover .map-image img {
+    transform: scale(1.08);
+  }
+  .map-footer {
+    background: var(--blue);
+    padding: 1rem;
+    text-align: center;
+    color: var(--white);
+    font-weight: 500;
+    font-size: 0.9rem;
+  }
+  .map-footer i {
+    color: var(--orange);
+    margin-right: 0.5rem;
+  }
 
   /* ── COMPROMISO ── */
   #compromiso { padding: 100px 0; background: var(--blue); clip-path: polygon(0 50px, 100% 0, 100% calc(100% - 50px), 0 100%); margin: -2px 0; }
@@ -423,37 +539,24 @@
   @media (max-width: 900px) {
     nav ul { display: none; }
     .hamburger { display: flex; }
-    .quienes-grid, .ben-layout, .compromiso-inner, .contacto-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .quienes-grid, .ben-layout, .compromiso-inner, .contacto-grid, .expansion-grid { grid-template-columns: 1fr; gap: 2.5rem; }
     .mvp-grid { grid-template-columns: 1fr; }
+    .servicios-grid, .servicios-grid-nuevo { grid-template-columns: 1fr 1fr; }
     #mvp, #compromiso { clip-path: none; }
-    .servicios-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-    .galeria-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
+    .galeria-grid { grid-template-columns: repeat(2, 1fr); }
     .form-row { grid-template-columns: 1fr; }
   }
   @media (max-width: 560px) {
-    .servicios-grid {
-      grid-template-columns: 1fr;
-    }
-    .cities-grid { grid-template-columns: 1fr 1fr; }
+    .servicios-grid, .servicios-grid-nuevo { grid-template-columns: 1fr; }
     .hero-stats { gap: 1.5rem; justify-content: center; }
     .equipo-grid { grid-template-columns: 1fr; }
     .comp-visual { grid-template-columns: 1fr 1fr; }
     .hero-cta { justify-content: center; }
     .hero-content { text-align: center; }
     .hero-stats { justify-content: center; }
-    .galeria-grid {
-      gap: 10px;
-    }
-    .flota-info {
-      padding: 1.5rem;
-    }
-    .flota-info h3 {
-      font-size: 1.4rem;
-    }
+    .galeria-grid { gap: 10px; }
+    .flota-info { padding: 1.5rem; }
+    .flota-info h3 { font-size: 1.4rem; }
   }
 </style>
 </head>
@@ -471,11 +574,11 @@
   </div>
   <ul>
     <li><a href="#quienes">Nosotros</a></li>
-    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#servicios-principales">Servicios</a></li>
     <li><a href="#beneficios">Beneficios</a></li>
     <li><a href="#galeria">Galería</a></li>
     <li><a href="#flota">Nuestra Flota</a></li>
-    <li><a href="#cobertura">Cobertura</a></li>
+    <li><a href="#expansion">Cobertura</a></li>
     <li><a href="#contacto">Contacto</a></li>
   </ul>
   <button class="hamburger" id="hamburger" aria-label="Menú">
@@ -486,33 +589,33 @@
 <!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <a href="#quienes">Nosotros</a>
-  <a href="#servicios">Servicios</a>
+  <a href="#servicios-principales">Servicios</a>
   <a href="#beneficios">Beneficios</a>
   <a href="#galeria">Galería</a>
   <a href="#flota">Nuestra Flota</a>
-  <a href="#cobertura">Cobertura</a>
+  <a href="#expansion">Cobertura</a>
   <a href="#contacto">Contacto</a>
 </div>
 
-<!-- HERO (SIN DIAGONAL) -->
+<!-- HERO -->
 <section id="hero">
   <div class="hero-bg"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow"><i class="fas fa-truck-moving"></i> &nbsp;Mudanzas seguras en Chile</div>
+    <div class="hero-eyebrow"><i class="fas fa-truck-moving"></i> &nbsp;Transporte de carga global</div>
     <h1 class="hero-title">
       <span class="transportes">TRANSPORTES</span>
       <span class="poblete">POBLETE</span>
-      <span class="slogan">Mudanzas · Consolidados · Traslado de vehículos</span>
+      <span class="slogan">Fletes, mudanzas y logística para empresas</span>
     </h1>
-    <p class="hero-sub">✔️ Traslado de cargas   ✔️ Seguro de carga incluido   ✔️ Camiones con plataforma hidráulica. <strong>¡Atención! Cotiza tu mudanza ahora.</strong></p>
+    <p class="hero-sub">✔️ Seguro de carga incluido  ✔️ Flota con rampla hidráulica  ✔️ Seguimiento en tiempo real. <strong>¡Soluciones logísticas a la medida de tu negocio!</strong></p>
     <div class="hero-cta">
-      <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Llama ya: +56 9 9891 4239</a>
-      <a href="#servicios" class="btn btn-outline"><i class="fas fa-boxes"></i> Nuestros Servicios</a>
+      <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa"><i class="fab fa-whatsapp"></i> Cotizar Ahora: +56 9 9891 4239</a>
+      <a href="#servicios-principales" class="btn btn-outline"><i class="fas fa-boxes"></i> Ver Servicios</a>
     </div>
     <div class="hero-stats">
-      <div class="hero-stat"><span>8+</span><p>Ciudades del Sur</p></div>
-      <div class="hero-stat"><span>60m³</span><p>Capacidad</p></div>
-      <div class="hero-stat"><span>100%</span><p>Seguro incluido</p></div>
+      <div class="hero-stat"><span>+15</span><p>Ciudades en Chile</p></div>
+      <div class="hero-stat"><span>+100</span><p>Clientes</p></div>
+      <div class="hero-stat"><span>24/7</span><p>Disponibilidad</p></div>
     </div>
   </div>
 </section>
@@ -522,19 +625,19 @@
   <div class="container">
     <div class="reveal">
       <span class="section-tag">Conócenos</span>
-      <h2 class="section-title">¿QUIÉNES <span class="ital">SOMOS?</span></h2>
+      <h2 class="section-title">TRANSPORTE EFICIENTE <span class="ital">Y SEGURO</span></h2>
     </div>
     <div class="quienes-grid">
       <div class="quienes-text reveal">
-        <p>Somos <strong>Transportes Poblete</strong>, una empresa chilena con base en <strong>Los Eucaliptus, Talagante</strong>, Región Metropolitana de Santiago. Especialistas en <strong>mudanzas seguras, consolidados de carga y traslado de vehículos</strong>.</p>
-        <p>Contamos con <strong>60m³ de espacio, seguro de carga incluido y camiones con plataforma hidráulica</strong>. Realizamos servicios puerta a puerta con puntualidad y responsabilidad.</p>
-        <p><strong>¡Atención!</strong> Camiones con destino al sur: Puerto Montt, Osorno, Valdivia, Temuco, Angol, Los Ángeles, Concepción, Chillán. Tu confianza es nuestra prioridad.</p>
-        <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="margin-top:1.5rem;"><i class="fab fa-whatsapp"></i> Cotiza tu mudanza ahora</a>
+        <p>Somos <strong>Transportes Poblete</strong>, una empresa chilena con amplia experiencia en el rubro del <strong>transporte de carga, fletes y mudanzas</strong>. Nos especializamos en ofrecer soluciones logísticas integrales para particulares y empresas a lo largo de todo Chile.</p>
+        <p>Contamos con una flota de <strong>camiones propios equipados con rampa hidráulica</strong> y tecnología GPS para un seguimiento en tiempo real. Ofrecemos <strong>seguro de carga incluido</strong> en nuestros servicios, garantizando la máxima protección para tus bienes.</p>
+        <p><strong>¡Optimiza tu logística!</strong> Aprovecha nuestros servicios de <strong>flete consolidado y viajes de retorno</strong> para reducir costos y aumentar la eficiencia de tus envíos.</p>
+        <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="margin-top:1.5rem;"><i class="fab fa-whatsapp"></i> Solicita una cotización</a>
       </div>
       <div class="quienes-imgs reveal" style="transition-delay:.15s">
-        <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-15-at-3.47.13-PM-1.jpeg" alt="Mudanza profesional">
-        <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.33.48-PM-1.jpeg" alt="Camión plataforma hidráulica">
-        <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.33.48-PM-2.jpeg" alt="Flota Transportes Poblete">
+        <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-15-at-3.47.13-PM-1.jpeg" alt="Camión con rampa hidráulica">
+        <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.33.48-PM-1.jpeg" alt="Flota de camiones">
+        <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.33.48-PM-2.jpeg" alt="Operación de carga">
       </div>
     </div>
   </div>
@@ -544,93 +647,147 @@
 <section id="mvp">
   <div class="container">
     <div class="reveal">
-      <span class="section-tag">Nuestra Filosofía</span>
-      <h2 class="section-title" style="color:var(--white);">MISIÓN, VISIÓN <span class="ital">& OBJETIVO</span></h2>
+      <span class="section-tag">Soluciones Logísticas</span>
+      <h2 class="section-title" style="color:var(--white);">EFICIENCIA, <span class="ital">CONFIANZA Y TECNOLOGÍA</span></h2>
     </div>
     <div class="mvp-grid">
-      <div class="mvp-card reveal"><div class="card-num">01</div><h3><i class="fas fa-bullseye" style="margin-right:.4rem"></i>Misión</h3><p>Brindar servicios de mudanza y carga confiables en Chile, cuidando cada bien y superando expectativas con flota moderna y seguro incluido.</p></div>
-      <div class="mvp-card reveal" style="transition-delay:.1s"><div class="card-num">02</div><h3><i class="fas fa-eye" style="margin-right:.4rem"></i>Visión</h3><p>Ser la empresa de transportes líder en la zona sur de Chile, reconocida por seguridad, cobertura total y atención personalizada.</p></div>
-      <div class="mvp-card reveal" style="transition-delay:.2s"><div class="card-num">03</div><h3><i class="fas fa-rocket" style="margin-right:.4rem"></i>Objetivo</h3><p>Que cada cliente viva una mudanza sin estrés, con plataforma hidráulica, espacio garantizado y respaldo total.</p></div>
+      <div class="mvp-card reveal"><div class="card-num">01</div><h3><i class="fas fa-chart-line" style="margin-right:.4rem"></i>Eficiencia</h3><p>Ahorro en costos logísticos para tu empresa gracias a nuestras rutas optimizadas y sistema de carga consolidada.</p></div>
+      <div class="mvp-card reveal" style="transition-delay:.1s"><div class="card-num">02</div><h3><i class="fas fa-cubes" style="margin-right:.4rem"></i>Carga Consolidada</h3><p>Paga sólo por el espacio que necesitas. Ideal para cargas pequeñas y medianas compartiendo el flete.</p></div>
+      <div class="mvp-card reveal" style="transition-delay:.2s"><div class="card-num">03</div><h3><i class="fas fa-exchange-alt" style="margin-right:.4rem"></i>Viajes de Retorno</h3><p>Tarifas preferenciales para tus envíos frecuentes, aprovechando nuestras rutas activas.</p></div>
     </div>
   </div>
 </section>
 
-<!-- SERVICIOS (6 servicios en 3x2) -->
+<!-- NUEVA SECCIÓN: SERVICIOS PRINCIPALES (CARDS CON ÍCONOS Y ESTILO NARANJA) -->
+<section id="servicios-principales">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-tag">Nuestra Oferta</span>
+      <h2 class="section-title">SERVICIOS <span class="ital">ESTRATÉGICOS</span></h2>
+    </div>
+    <div class="servicios-grid-nuevo">
+      <!-- Card 1: Flota nacional -->
+      <div class="servicio-card-nuevo reveal">
+        <div class="servicio-img-nuevo">
+          <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-15-at-3.47.13-PM-1.jpeg" alt="Flota nacional">
+        </div>
+        <div class="servicio-contenido">
+          <h3><i class="fas fa-truck" style="color: var(--orange); margin-right: 8px;"></i> FLOTA NACIONAL</h3>
+          <p>Realizamos traslados a lo largo de todo el país con la más alta estándar de seguridad y eficiencia.</p>
+          <ul class="servicio-lista">
+            <li><i class="fas fa-map-marked-alt"></i> Monitoreo GPS en tiempo real</li>
+            <li><i class="fas fa-shield-alt"></i> Seguro de carga incluido</li>
+            <li><i class="fas fa-truck-ramp-box"></i> Plataforma hidráulica</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Card 2: Soluciones logísticas -->
+      <div class="servicio-card-nuevo reveal" style="transition-delay:.1s">
+        <div class="servicio-img-nuevo">
+          <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.56-PM-1.jpeg" alt="Soluciones logísticas">
+        </div>
+        <div class="servicio-contenido">
+          <h3><i class="fas fa-chart-line" style="color: var(--orange); margin-right: 8px;"></i> LOGÍSTICA INTEGRAL</h3>
+          <p>Gestión completa de tu cadena de suministro, desde el retiro hasta la entrega final.</p>
+          <ul class="servicio-lista">
+            <li><i class="fas fa-car"></i> Traslado de vehículos</li>
+            <li><i class="fas fa-cubes"></i> Consolidado de carga</li>
+            <li><i class="fas fa-boxes"></i> Servicios de embalaje</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Card 3: Operaciones especiales -->
+      <div class="servicio-card-nuevo reveal" style="transition-delay:.2s">
+        <div class="servicio-img-nuevo">
+          <img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-15-at-3.47.18-PM-1.jpeg" alt="Operaciones especiales">
+        </div>
+        <div class="servicio-contenido">
+          <h3><i class="fas fa-cog" style="color: var(--orange); margin-right: 8px;"></i> OPERACIONES ESPECIALES</h3>
+          <p>Atención personalizada para proyectos y cargas que requieren un cuidado adicional.</p>
+          <ul class="servicio-lista">
+            <li><i class="fas fa-clock"></i> Disponibilidad 24/7</li>
+            <li><i class="fas fa-hand-sparkles"></i> Personal altamente capacitado</li>
+            <li><i class="fas fa-chart-simple"></i> Rutas optimizadas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS ADICIONALES (LOS ORIGINALES EN CARDS) -->
 <section id="servicios">
   <div class="container">
     <div class="reveal">
-      <span class="section-tag">Lo que hacemos</span>
-      <h2 class="section-title">NUESTROS <span class="ital">SERVICIOS</span></h2>
+      <span class="section-tag">Soluciones a tu medida</span>
+      <h2 class="section-title">SERVICIOS <span class="ital">ESPECIALIZADOS</span></h2>
     </div>
     <div class="servicios-grid">
-      <div class="servicio-card reveal"><div class="serv-icon"><i class="fas fa-truck"></i></div><h3>Mudanzas seguras</h3><p>Traslado completo de tu hogar u oficina, con embalaje y cuidado profesional.</p></div>
-      <div class="servicio-card reveal" style="transition-delay:.05s"><div class="serv-icon"><i class="fas fa-boxes"></i></div><h3>Consolidados de carga</h3><p>Optimizamos el espacio compartiendo flete, ideal para cargas pequeñas o medianas.</p></div>
-      <div class="servicio-card reveal" style="transition-delay:.1s"><div class="serv-icon"><i class="fas fa-car"></i></div><h3>Traslado de vehículos</h3><p>Transporte seguro de autos, motos o maquinaria menor en rampa hidráulica.</p></div>
-      <div class="servicio-card reveal" style="transition-delay:.15s"><div class="serv-icon"><i class="fas fa-shield-alt"></i></div><h3>Seguro de carga</h3><p>Todos nuestros servicios incluyen seguro de carga para tu tranquilidad.</p></div>
-      <div class="servicio-card reveal" style="transition-delay:.2s"><div class="serv-icon"><i class="fas fa-tachometer-alt"></i></div><h3>Plataforma hidráulica</h3><p>Camiones equipados con rampa hidráulica para carga y descarga sin esfuerzo.</p></div>
-      <div class="servicio-card reveal" style="transition-delay:.25s"><div class="serv-icon"><i class="fas fa-map-marked-alt"></i></div><h3>Rutas al Sur de Chile</h3><p>Cobertura a Puerto Montt, Osorno, Valdivia, Temuco, Angol, Los Ángeles, Concepción, Chillán.</p></div>
+      <div class="servicio-card reveal"><div class="serv-icon"><i class="fas fa-truck"></i></div><h3>Fletes y Mudanzas</h3><p>Servicio puerta a puerta para particulares y empresas. Cuidamos cada detalle de tu traslado.</p></div>
+      <div class="servicio-card reveal" style="transition-delay:.05s"><div class="serv-icon"><i class="fas fa-hand-holding-usd"></i></div><h3>Flete Consolidado</h3><p>Optimiza costos compartiendo el espacio de carga. Eficiente y económico.</p></div>
+      <div class="servicio-card reveal" style="transition-delay:.1s"><div class="serv-icon"><i class="fas fa-route"></i></div><h3>Viajes de Retorno</h3><p>Rutas frecuentes con tarifas especiales para tus envíos regulares.</p></div>
+      <div class="servicio-card reveal" style="transition-delay:.15s"><div class="serv-icon"><i class="fas fa-building"></i></div><h3>Soluciones para Empresas</h3><p>Logística integral, flota dedicada y seguimiento GPS para tu operación.</p></div>
+      <div class="servicio-card reveal" style="transition-delay:.2s"><div class="serv-icon"><i class="fas fa-car"></i></div><h3>Traslado de Vehículos</h3><p>Transporte seguro de autos, camionetas y maquinaria menor en rampa especial.</p></div>
+      <div class="servicio-card reveal" style="transition-delay:.25s"><div class="serv-icon"><i class="fas fa-tachometer-alt"></i></div><h3>Carga y Descarga</h3><p>Servicio profesional con rampa hidráulica y personal capacitado.</p></div>
     </div>
   </div>
 </section>
 
-<!-- BENEFICIOS + EQUIPOS -->
+<!-- BENEFICIOS + FLOTA -->
 <section id="beneficios">
   <div class="container">
     <div class="reveal">
       <span class="section-tag">¿Por qué elegirnos?</span>
-      <h2 class="section-title">VENTAJAS DE MUDARTE <span class="ital">CON TRANSPORTES POBLETE</span></h2>
+      <h2 class="section-title">RAZONES PARA <span class="ital">CONFIAR EN TRANSPORTES POBLETE</span></h2>
     </div>
     <div class="ben-layout">
       <div class="ben-list reveal">
-        <div class="ben-item"><div class="ben-icon"><i class="fas fa-hand-holding-heart"></i></div><div><h4>Atención personalizada</h4><p>Te acompañamos desde la cotización hasta la descarga final.</p></div></div>
-        <div class="ben-item"><div class="ben-icon"><i class="fas fa-truck-ramp-box"></i></div><div><h4>Plataforma hidráulica</h4><p>Facilidad para subir y bajar muebles pesados sin riesgos.</p></div></div>
-        <div class="ben-item"><div class="ben-icon"><i class="fas fa-shield-alt"></i></div><div><h4>Seguro de carga incluido</h4><p>Tus bienes protegidos ante cualquier imprevisto.</p></div></div>
-        <div class="ben-item"><div class="ben-icon"><i class="fas fa-clock"></i></div><div><h4>Puntualidad garantizada</h4><p>Respetamos los horarios acordados en cada destino.</p></div></div>
-        <div class="ben-item"><div class="ben-icon"><i class="fas fa-cubes"></i></div><div><h4>60m³ de espacio</h4><p>Capacidad para mudanzas grandes y consolidados eficientes.</p></div></div>
-        <div class="ben-item"><div class="ben-icon"><i class="fas fa-road"></i></div><div><h4>Cobertura total sur de Chile</h4><p>Llegamos a todas las ciudades clave de la zona sur.</p></div></div>
+        <div class="ben-item"><div class="ben-icon"><i class="fas fa-truck-fast"></i></div><div><h4>Camiones Propios y Modernos</h4><p>Equipados con rampa hidráulica y capacidades de 8.000, 10.000 y 15.000 kilos.</p></div></div>
+        <div class="ben-item"><div class="ben-icon"><i class="fas fa-map-marked-alt"></i></div><div><h4>Seguimiento en Tiempo Real</h4><p>Información compartida vía GPS para tu tranquilidad.</p></div></div>
+        <div class="ben-item"><div class="ben-icon"><i class="fas fa-shield-alt"></i></div><div><h4>Seguro de Carga Incluido</h4><p>Protección completa para tus bienes en todo el territorio nacional.</p></div></div>
+        <div class="ben-item"><div class="ben-icon"><i class="fas fa-headset"></i></div><div><h4>Atención Integral 24/7</h4><p>Servicio de carga y descarga con chofer y peoneta experimentados.</p></div></div>
       </div>
       <div class="reveal" style="transition-delay:.15s">
         <div class="equipos-box">
-          <h3>Nuestra <span>Flota</span> y Equipo</h3>
+          <h3>Flota <span>Especializada</span></h3>
           <div class="equipo-grid">
-            <div class="equipo-item"><i class="fas fa-truck"></i> Camiones 60m³</div>
-            <div class="equipo-item"><i class="fas fa-truck-moving"></i> Plataforma hidráulica</div>
-            <div class="equipo-item"><i class="fas fa-trailer"></i> Consolidados de carga</div>
-            <div class="equipo-item"><i class="fas fa-tools"></i> Amarre profesional</div>
-            <div class="equipo-item"><i class="fas fa-dolly"></i> Equipo de maniobra</div>
-            <div class="equipo-item"><i class="fas fa-user-hard-hat"></i> Choferes expertos en rutas del sur</div>
+            <div class="equipo-item"><i class="fas fa-truck"></i> Camiones de Todo Tipo</div>
+            <div class="equipo-item"><i class="fas fa-truck-ramp-box"></i> Rampa Hidráulica</div>
+            <div class="equipo-item"><i class="fas fa-map-marked-alt"></i> Monitoreo GPS</div>
+            <div class="equipo-item"><i class="fas fa-hand-sparkles"></i> Peonetas Profesionales</div>
+            <div class="equipo-item"><i class="fas fa-laptop-code"></i> Gestión Digital</div>
+            <div class="equipo-item"><i class="fas fa-shield-virus"></i> Seguro Todo Riesgo</div>
           </div>
         </div>
-        <!-- Texto de conversión mejorado y llamativo -->
         <div style="margin-top:1.5rem;background:linear-gradient(135deg, #FFF5EE 0%, #FFFFFF 100%);border-radius:12px;padding:2rem;border:2px solid var(--orange);box-shadow:0 8px 20px rgba(244,123,32,0.15);">
           <div style="display:flex;align-items:center;gap:0.8rem;margin-bottom:1rem;flex-wrap:wrap;">
-            <i class="fas fa-truck-fast" style="font-size:2rem;color:var(--orange);"></i>
-            <h4 style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.6rem;text-transform:uppercase;color:var(--blue);margin:0;">¡LLEGA A TODO EL SUR DE CHILE!</h4>
+            <i class="fas fa-chart-line" style="font-size:2rem;color:var(--orange);"></i>
+            <h4 style="font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:1.6rem;text-transform:uppercase;color:var(--blue);margin:0;">¡OPTIMIZA TU LOGÍSTICA!</h4>
           </div>
-          <p style="font-size:1rem;line-height:1.7;color:#2C3E66;margin-bottom:1rem;font-weight:500;">🚛 <strong>Puerto Montt · Osorno · Valdivia · Temuco · Angol · Los Ángeles · Concepción · Chillán</strong></p>
-          <p style="font-size:0.95rem;line-height:1.6;color:#5A6480;margin-bottom:1.2rem;">✔️ Mudanzas completas · ✔️ Consolidados de carga · ✔️ Traslado de vehículos · ✔️ Carga general</p>
+          <p style="font-size:1rem;line-height:1.7;color:#2C3E66;margin-bottom:1rem;font-weight:500;">🚛 <strong>Aprovecha nuestros fletes consolidados y viajes de retorno.</strong> La solución ideal para comercializadoras, distribuidores y empresas de insumos.</p>
           <div style="background:var(--orange);padding:0.8rem;border-radius:8px;text-align:center;margin-bottom:1rem;">
-            <p style="font-size:1.1rem;font-weight:700;color:var(--white);margin:0;"><i class="fab fa-whatsapp" style="margin-right:0.5rem;"></i> +56 9 9891 4239 · ¡Cotiza hoy mismo!</p>
+            <p style="font-size:1.1rem;font-weight:700;color:var(--white);margin:0;"><i class="fab fa-whatsapp" style="margin-right:0.5rem;"></i> +56 9 9891 4239 · ¡Cotiza tu operación!</p>
           </div>
-          <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="width:100%; justify-content: center; background:var(--wa);"><i class="fab fa-whatsapp"></i> ¡RESERVA TU CAMIÓN AHORA!</a>
+          <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="width:100%; justify-content: center; background:var(--wa);"><i class="fab fa-whatsapp"></i> HABLA CON UN EXPERTO</a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- GALERÍA (16 imágenes, 4x4, sin hover text) -->
+<!-- GALERÍA -->
 <section id="galeria">
   <div class="container">
     <div class="reveal">
       <span class="section-tag">Nuestro Trabajo</span>
-      <h2 class="section-title">GALERÍA DE <span class="ital">MUDANZAS</span></h2>
+      <h2 class="section-title">GALERÍA DE <span class="ital">OPERACIONES</span></h2>
     </div>
     <div class="galeria-grid">
+      <!-- Se mantienen las 16 imágenes originales -->
       <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.55-PM.jpeg" alt="Camión plataforma"></div>
       <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.56-PM.jpeg" alt="Consolidado"></div>
       <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.58-PM-2.jpeg" alt="Vehículos"></div>
-      <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.54-PM.jpeg" alt="Sur"></div>
+      <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.54-PM.jpeg" alt="Carga"></div>
       <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.56-PM-1.jpeg" alt="60m3"></div>
       <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-13-at-5.36.59-PM.jpeg" alt="Entrega"></div>
       <div class="galeria-item"><img src="https://arqfra-ai.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-04-15-at-3.47.18-PM.jpeg" alt="Flota"></div>
@@ -647,12 +804,12 @@
   </div>
 </section>
 
-<!-- NUESTRA FLOTA (VIDEO MUTEADO) -->
+<!-- NUESTRA FLOTA (VIDEO) -->
 <section id="flota">
   <div class="container">
     <div class="reveal" style="text-align:center; margin-bottom:2rem;">
-      <span class="section-tag">Conoce nuestro equipo</span>
-      <h2 class="section-title">NUESTRA <span class="ital">FLOTA</span></h2>
+      <span class="section-tag">Tecnología y Equipamiento</span>
+      <h2 class="section-title">CONOCE NUESTRA <span class="ital">FLOTA</span></h2>
     </div>
     <div class="flota-container reveal">
       <div class="flota-video">
@@ -662,30 +819,36 @@
         </video>
       </div>
       <div class="flota-info">
-        <h3>Vehículos preparados para <span>cualquier desafío</span></h3>
-        <p>Camiones con plataforma hidráulica, rampas, amarres profesionales y 60m³ de capacidad. Garantizamos seguridad y puntualidad en cada ruta hacia el sur de Chile.</p>
+        <h3>Equipamiento <span>Especializado</span></h3>
+        <p>Desde furgones para fletes express hasta camiones con rampa especial para vehículos. Flota moderna con tecnología GPS y sistemas de sujeción profesional.</p>
         <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="margin-top: 1.5rem;"><i class="fab fa-whatsapp"></i> Consulta disponibilidad</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- COBERTURA -->
-<section id="cobertura">
+<!-- EXPANSIÓN NACIONAL CON MAPA INTERACTIVO (ZOOM) -->
+<section id="expansion">
   <div class="container">
     <div class="reveal">
-      <span class="section-tag">Destinos al Sur</span>
-      <h2 class="section-title">CAMIONES CON DESTINO <span class="ital">AL SUR DE CHILE</span></h2>
+      <span class="section-tag">Expansión Nacional</span>
+      <h2 class="section-title">LLEGAMOS <span class="ital">A TODO CHILE</span></h2>
     </div>
-    <div class="cities-grid">
-      <div class="city-card reveal"><div class="city-num"><span>01</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>X Región</p><h4>Puerto Montt</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.05s"><div class="city-num"><span>02</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>X Región</p><h4>Osorno</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.1s"><div class="city-num"><span>03</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>XIV Región</p><h4>Valdivia</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.15s"><div class="city-num"><span>04</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>IX Región</p><h4>Temuco</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.2s"><div class="city-num"><span>05</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>IX Región</p><h4>Angol</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.25s"><div class="city-num"><span>06</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>VIII Región</p><h4>Los Ángeles</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.3s"><div class="city-num"><span>07</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>VIII Región</p><h4>Concepción</h4></div></div>
-      <div class="city-card reveal" style="transition-delay:.35s"><div class="city-num"><span>08</span><i class="fas fa-map-pin"></i></div><div class="city-info"><p>XVI Región</p><h4>Chillán</h4></div></div>
+    <div class="expansion-grid">
+      <div class="expansion-text reveal">
+        <p>En <strong>Transportes Poblete</strong> tenemos presencia en todo el territorio nacional. Desde Arica hasta Punta Arenas, nuestra flota está preparada para llegar a cada rincón de Chile con la misma calidad y compromiso.</p>
+        <p>Contamos con rutas optimizadas, alianzas estratégicas y una red de colaboradores que nos permiten ofrecer <strong>cobertura total</strong> para tus envíos, sin importar la distancia. Ya sea que necesites fletes para el norte minero o mudanzas hacia el sur austral, nosotros te llevamos.</p>
+        <p><strong>Confía en quienes conocen las rutas de Chile como la palma de su mano.</strong> Más de 15 ciudades cubiertas con salidas semanales garantizadas.</p>
+        <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="margin-top:1rem;"><i class="fab fa-whatsapp"></i> Consulta disponibilidad a tu ciudad</a>
+      </div>
+      <div class="map-container reveal" style="transition-delay:.15s">
+        <div class="map-image">
+          <img src="http://arqfra-ai.com/wp-content/uploads/2026/04/380157275_11489444-1.png" alt="Mapa interactivo de Chile">
+        </div>
+        <div class="map-footer">
+          <i class="fas fa-map-marker-alt"></i> Cobertura en todo el País
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -695,17 +858,17 @@
   <div class="container">
     <div class="compromiso-inner">
       <div class="comp-text reveal">
-        <span class="section-tag">Nuestro Compromiso</span>
-        <h2 class="section-title">MUDANZAS <span class="ital">CONFIANZA</span></h2>
-        <p>En <strong>Transportes Poblete</strong> sabemos que una mudanza es mucho más que mover cajas: es trasladar tus recuerdos, tu historia y tu futuro en Chile.</p>
-        <p>Por eso ofrecemos <strong>seguro de carga incluido, camiones con plataforma hidráulica y cobertura total al sur</strong>. Tu tranquilidad es nuestra prioridad.</p>
-        <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="margin-top:2rem;"><i class="fab fa-whatsapp"></i> Cotiza ahora: +56 9 9891 4239</a>
+        <span class="section-tag">Confianza y Cumplimiento</span>
+        <h2 class="section-title">MÁS QUE TRANSPORTAR, <span class="ital">ASEGURAMOS EL ÉXITO DE TU OPERACIÓN</span></h2>
+        <p>En <strong>Transportes Poblete</strong> sabemos que cada envío es un compromiso. Por eso, cuidamos cada detalle para que tu tranquilidad sea nuestra prioridad.</p>
+        <p>Confianza, puntualidad y <strong>seguimiento en tiempo real para cada traslado</strong>. Llegamos donde otros no pueden, tratando cada carga con la máxima prioridad.</p>
+        <a href="https://wa.me/56998914239" target="_blank" class="btn btn-wa" style="margin-top:2rem;"><i class="fab fa-whatsapp"></i> Cotiza tu servicio ahora</a>
       </div>
       <div class="comp-visual reveal" style="transition-delay:.15s">
-        <div class="comp-stat"><i class="fas fa-shield-alt"></i><h4>Seguro incluido</h4></div>
-        <div class="comp-stat"><i class="fas fa-tachometer-alt"></i><h4>Plataforma hidráulica</h4></div>
-        <div class="comp-stat"><i class="fas fa-cubes"></i><h4>60m³ de espacio</h4></div>
-        <div class="comp-stat"><i class="fas fa-heart"></i><h4>Confianza total</h4></div>
+        <div class="comp-stat"><i class="fas fa-clock"></i><h4>Disponibilidad 24/7</h4></div>
+        <div class="comp-stat"><i class="fas fa-chalkboard-user"></i><h4>Experiencia Profesional</h4></div>
+        <div class="comp-stat"><i class="fas fa-handshake"></i><h4>Confianza y Cumplimiento</h4></div>
+        <div class="comp-stat"><i class="fas fa-satellite-dish"></i><h4>Tecnología Avanzada</h4></div>
       </div>
     </div>
   </div>
@@ -716,25 +879,25 @@
   <div class="container">
     <div class="reveal">
       <span class="section-tag">Escríbenos</span>
-      <h2 class="section-title">¡MUÉVETE CON <span class="ital">TRANSPORTES POBLETE!</span></h2>
+      <h2 class="section-title">CONTÁCTANOS <span class="ital">Y COTIZA TU SERVICIO</span></h2>
     </div>
     <div class="contacto-grid">
       <div class="contact-info reveal">
         <a href="https://wa.me/56998914239" target="_blank" class="contact-item">
           <div class="contact-icon" style="background:var(--wa);"><i class="fab fa-whatsapp"></i></div>
-          <div><span>+56 9 9891 4239</span><small>WhatsApp — cotiza tu mudanza ahora</small></div>
+          <div><span>+56 9 9891 4239</span><small>WhatsApp — Respuesta inmediata</small></div>
         </a>
         <div class="contact-item">
           <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
-          <div><span>Los Eucaliptus, Talagante, Región Metropolitana de Santiago, Chile</span><small>Base operativa y atención personalizada</small></div>
+          <div><span>Los Eucaliptus, Talagante, Región Metropolitana, Chile</span><small>Base operativa central</small></div>
         </div>
         <div class="contact-item">
-          <div class="contact-icon"><i class="fas fa-clock"></i></div>
-          <div><span>Lun a Vie 8:30 a 19:00 | Sábados 9:00 a 13:00</span><small>Emergencias fuera de horario consultar</small></div>
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div><span>contacto@transportespoblete.cl</span><small>Envíanos tus consultas</small></div>
         </div>
         <div class="contact-item">
           <div class="contact-icon"><i class="fas fa-shield-alt"></i></div>
-          <div><span>Seguro de carga incluido en todos los servicios</span><small>Protección total para tu mudanza</small></div>
+          <div><span>Seguro de carga incluido en todos los servicios</span><small>Protección total para tu carga</small></div>
         </div>
       </div>
 
@@ -745,22 +908,23 @@
           <div class="form-group"><label>Teléfono</label><input type="tel" id="f-tel" placeholder="+56 9 XXXX XXXX"></div>
         </div>
         <div class="form-row">
-          <div class="form-group"><label>Origen</label><input type="text" id="f-origen" placeholder="Ciudad de origen (ej: Talagante)"></div>
-          <div class="form-group"><label>Destino</label><input type="text" id="f-destino" placeholder="Ciudad de destino (sur de Chile)"></div>
+          <div class="form-group"><label>Origen</label><input type="text" id="f-origen" placeholder="Ciudad de origen"></div>
+          <div class="form-group"><label>Destino</label><input type="text" id="f-destino" placeholder="Ciudad de destino"></div>
         </div>
         <div class="form-group">
           <label>Tipo de servicio</label>
           <select id="f-servicio">
             <option value="">Selecciona una opción</option>
-            <option>Mudanza completa</option>
-            <option>Consolidado de carga</option>
+            <option>Flete / Mudanza completa</option>
+            <option>Flete Consolidado</option>
+            <option>Viaje de Retorno</option>
             <option>Traslado de vehículos</option>
-            <option>Solo carga suelta</option>
+            <option>Servicio para empresas</option>
           </select>
         </div>
         <div class="form-group">
           <label>Mensaje / Detalles</label>
-          <textarea id="f-mensaje" placeholder="¿Qué necesitas mudar? ¿Volumen aproximado? Fechas..."></textarea>
+          <textarea id="f-mensaje" placeholder="¿Qué necesitas transportar? Volumen, fechas, etc."></textarea>
         </div>
         <button class="btn btn-wa btn-form" id="sendWa">
           <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
@@ -773,9 +937,9 @@
   </div>
 </section>
 
-<!-- FOOTER (sin hashtags) -->
+<!-- FOOTER -->
 <footer>
-  <p><span class="footer-brand">Transportes Poblete</span> · Mudanzas seguras en Chile · Los Eucaliptus, Talagante · +56 9 9891 4239</p>
+  <p><span class="footer-brand">Transportes Poblete</span> · Fletes, mudanzas y logística para empresas · Los Eucaliptus, Talagante · +56 9 9891 4239</p>
 </footer>
 
 <script>
@@ -820,14 +984,14 @@
 
     if (!nombre) { alert('Por favor ingresa tu nombre.'); return; }
 
-    let text = `¡Hola Transportes Poblete! 👋 Necesito cotizar una mudanza / carga.\n\n`;
+    let text = `¡Hola Transportes Poblete! 👋 Necesito cotizar un servicio de transporte.\n\n`;
     text += `*Nombre:* ${nombre}\n`;
     if (tel)      text += `*Teléfono:* ${tel}\n`;
     if (origen)   text += `*Origen:* ${origen}\n`;
     if (destino)  text += `*Destino:* ${destino}\n`;
-    if (servicio) text += `*Servicio:* ${servicio}\n`;
+    if (servicio) text += `*Tipo de Servicio:* ${servicio}\n`;
     if (mensaje)  text += `\n*Detalles:* ${mensaje}`;
-    text += `\n\n✅ Seguro de carga incluido. Camiones con plataforma hidráulica.`;
+    text += `\n\n✅ Busco eficiencia y seguridad para mi carga.`;
 
     const encoded = encodeURIComponent(text);
     const success = document.getElementById('formSuccess');
